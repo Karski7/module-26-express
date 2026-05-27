@@ -1,0 +1,31 @@
+<section class="panel">
+  <h2>Contact</h2>
+
+  {{#if errors.length}}
+    <ul class="errors">
+      {{#each errors}}
+        <li>{{this}}</li>
+      {{/each}}
+    </ul>
+  {{/if}}
+
+  <form class="contact-form" method="post" action="/contact" enctype="multipart/form-data">
+    <label>
+      Name
+      <input type="text" name="name" value="{{values.name}}">
+    </label>
+    <label>
+      Email
+      <input type="email" name="email" value="{{values.email}}">
+    </label>
+    <label>
+      Message
+      <textarea name="message" rows="4">{{values.message}}</textarea>
+    </label>
+    <label>
+      Project design
+      <input type="file" name="projectDesign" accept=".png,.jpg,.jpeg,.gif,image/png,image/jpeg,image/gif">
+    </label>
+    <button type="submit">Send</button>
+  </form>
+</section>

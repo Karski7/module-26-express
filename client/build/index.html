@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>New Wave Festival</title>
+    <link rel="stylesheet" href="/assets/festival.css">
+  </head>
+  <body>
+    <header class="festival-header">
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#prices">Prices</a>
+        <a href="#tickets">Order a ticket</a>
+      </nav>
+      <div>
+        <p class="eyebrow">New Wave Festival</p>
+        <h1>Three days of live music</h1>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="band">
+        <h2>Artists</h2>
+        <div id="concerts" class="grid"></div>
+      </section>
+
+      <section id="prices" class="band muted">
+        <h2>Prices</h2>
+        <p>Ticket prices are loaded from the Express REST API.</p>
+        <ul id="prices-list"></ul>
+      </section>
+
+      <section id="tickets" class="band">
+        <h2>Order a ticket</h2>
+        <p id="seat-summary">Loading seats...</p>
+        <div id="seats" class="seats"></div>
+        <form id="ticket-form" class="festival-form">
+          <label>Day <input type="number" name="day" min="1" value="1" required></label>
+          <label>Seat <input type="number" name="seat" min="1" max="15" required></label>
+          <label>Name <input type="text" name="client" required></label>
+          <label>Email <input type="email" name="email" required></label>
+          <button type="submit">Book seat</button>
+        </form>
+        <p id="status"></p>
+      </section>
+    </main>
+
+    <script src="/assets/festival.js"></script>
+  </body>
+</html>

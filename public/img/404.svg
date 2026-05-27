@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">404 not found</title>
+  <desc id="desc">A local 404 not found image used by the Express task.</desc>
+  <rect width="900" height="520" fill="#1f2933"/>
+  <circle cx="450" cy="215" r="140" fill="#f4c95d"/>
+  <text x="450" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-size="110" font-weight="700" fill="#1f2933">404</text>
+  <text x="450" y="345" text-anchor="middle" font-family="Arial, sans-serif" font-size="46" font-weight="700" fill="#fff">not found</text>
+  <text x="450" y="400" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#d7dee5">This image is loaded locally from public/img.</text>
+</svg>

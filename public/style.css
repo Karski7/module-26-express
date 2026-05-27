@@ -1,0 +1,120 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #1d2730;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f7f9;
+}
+
+.site-header,
+.site-footer {
+  padding: 24px;
+  color: #fff;
+  background: #243746;
+}
+
+.site-header h1 {
+  margin: 0 0 16px;
+  font-size: 28px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.page {
+  width: min(100% - 32px, 900px);
+  margin: 32px auto;
+}
+
+.panel {
+  padding: 28px;
+  border: 1px solid #d7dee5;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.theme-dark {
+  color: #f3f4f6;
+  background: #161b22;
+}
+
+.theme-dark .panel {
+  border-color: #313945;
+  background: #1f2630;
+}
+
+.dark-header {
+  background: #0f1318;
+}
+
+.warning {
+  border-color: #e3bd6b;
+  background: #fff8e8;
+}
+
+.success {
+  border-color: #91d09b;
+  background: #f0fff3;
+}
+
+.errors {
+  padding: 12px 16px 12px 34px;
+  border-radius: 6px;
+  color: #8f1d1d;
+  background: #ffe9e9;
+}
+
+.contact-form {
+  display: grid;
+  gap: 16px;
+}
+
+.contact-form label {
+  display: grid;
+  gap: 6px;
+  font-weight: 700;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #bbc7d1;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.contact-form button,
+.festival-form button {
+  width: max-content;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 6px;
+  color: #fff;
+  background: #216869;
+  cursor: pointer;
+}
+
+.center-screen {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+}
+
+.not-found-img {
+  width: min(90vw, 720px);
+}
